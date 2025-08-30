@@ -1,0 +1,6 @@
+@Web.Api.ProjectManagement360_HostAddress = http://localhost:5207
+
+GET {{Web.Api.ProjectManagement360_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
